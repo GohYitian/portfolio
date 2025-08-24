@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/GohYitian/portfolio.git/static/css/main.fddf0640.css",
+    "main.js": "/GohYitian/portfolio.git/static/js/main.a362ce8f.js",
+    "static/media/GohYitian_resume.pdf": "/GohYitian/portfolio.git/static/media/GohYitian_resume.8e7cf06cf6d64fe9ac5a.pdf",
+    "static/media/reactjs.png": "/GohYitian/portfolio.git/static/media/reactjs.c6e5c756849bdd39ab44.png",
+    "index.html": "/GohYitian/portfolio.git/index.html",
+    "main.fddf0640.css.map": "/GohYitian/portfolio.git/static/css/main.fddf0640.css.map",
+    "main.a362ce8f.js.map": "/GohYitian/portfolio.git/static/js/main.a362ce8f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fddf0640.css",
+    "static/js/main.a362ce8f.js"
+  ]
+}
